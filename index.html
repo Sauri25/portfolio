@@ -9,6 +9,9 @@
   <meta content="" name="keywords">
 
 
+  <!-- Preload the hero image for faster first paint -->
+  <link rel="preload" as="image" href="hero.webp" fetchpriority="high">
+
   <!-- Favicons -->
   <link rel="icon" href="icon.png" type="image/png">
 
@@ -80,7 +83,7 @@
     <!-- Hero Section -->
     <section id="hero" class="hero section dark-background">
 
-      <img src="Firefly 20250903155933.png" alt="" data-aos="fade-in" class="">
+      <img src="hero.webp" alt="" data-aos="fade-in" fetchpriority="high" decoding="async" class="">
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
         <h2>Saurav Raj Aryal</h2>
