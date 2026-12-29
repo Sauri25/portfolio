@@ -78,7 +78,11 @@
       mirror: false
     });
   }
-  window.addEventListener('load', aosInit);
+  // Initialize animations as soon as this script runs; don't wait for images to load.
+  aosInit();
+
+  // Recalculate animation positions after all page resources finish loading.
+  window.addEventListener('load', () => AOS.refresh());
 
   /**
    * Init typed.js
